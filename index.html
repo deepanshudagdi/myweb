@@ -1,0 +1,648 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <title>Deepanshu Dagdi | Business Lead &amp; Data Analyst</title>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+    
+    <link href="https://fonts.googleapis.com/css?family=Poppins:100,200,300,400,500,600,700,800,900" rel="stylesheet">
+
+    <link rel="stylesheet" href="css/open-iconic-bootstrap.min.css">
+    <link rel="stylesheet" href="css/animate.css">
+    
+    <link rel="stylesheet" href="css/owl.carousel.min.css">
+    <link rel="stylesheet" href="css/owl.theme.default.min.css">
+    <link rel="stylesheet" href="css/magnific-popup.css">
+
+    <link rel="stylesheet" href="css/aos.css">
+
+    <link rel="stylesheet" href="css/ionicons.min.css">
+    
+    <link rel="stylesheet" href="css/flaticon.css">
+    <link rel="stylesheet" href="css/icomoon.css">
+    <link rel="stylesheet" href="css/style.css">
+
+<style>
+
+/*======================================
+//--//-->   ABOUT & STYLING
+======================================*/
+
+.about-mf .box-shadow-full {
+  padding-top: 4rem;
+  padding-bottom: 4rem;
+}
+
+.about-mf .about-img {
+  margin-bottom: 2rem;
+}
+
+.about-mf .about-img img {
+  margin-left: 10px;
+}
+
+.skill-mf .progress {
+  margin: .5rem 0 1.2rem 0;
+  border-radius: 0;
+  height: .7rem;
+}
+
+.skill-mf .progress .progress-bar {
+  height: .7rem;
+  background-color: #ffbd39;
+}
+
+/* Animation styles */
+#typing-animation {
+  position: relative;
+  font-size: 30px;
+  font-weight: bold;
+  color: rgb(255, 255, 255);
+  overflow: hidden;
+  white-space: nowrap;
+  animation: typing 3s steps(20, end) infinite;
+}
+
+#typing-animation:before {
+  content: "";
+  top: 0;
+  left: 0;
+  width: 0;
+  height: 100%;
+  background-color: #ccc;
+  animation: typing-cursor 0.5s ease-in-out infinite;
+}
+
+@keyframes typing {
+  from {
+    width: 0;
+  }
+  to {
+    width: 100%;
+  }
+}
+
+@keyframes typing-cursor {
+  from {
+    width: 5px;
+  }
+  to {
+    width: 0;
+  }
+}
+
+/* Project image zoom effect */
+.zoom-effect {
+  overflow: hidden;
+  transition: transform 0.3s ease-out;
+}
+
+.zoom-effect:hover {
+  transform: scale(1.05);
+}
+
+.subheading-skill {
+  font-size: 14px;
+  color: #ffbd39;
+  font-weight: 600;
+  margin-top: 10px;
+  margin-bottom: 4px;
+  display: block;
+}
+
+.badge-tag {
+  display: inline-block;
+  padding: 5px 12px;
+  background: rgba(255, 189, 57, 0.15);
+  color: #ffbd39;
+  border: 1px solid rgba(255, 189, 57, 0.4);
+  border-radius: 20px;
+  font-size: 13px;
+  margin: 3px 4px 3px 0;
+}
+
+.resume-wrap ul {
+  padding-left: 20px;
+}
+
+.resume-wrap ul li {
+  margin-bottom: 8px;
+  line-height: 1.6;
+}
+
+</style>
+
+  </head>
+  <body data-spy="scroll" data-target=".site-navbar-target" data-offset="300">
+	  
+    <nav class="navbar navbar-expand-lg navbar-dark ftco_navbar ftco-navbar-light site-navbar-target" id="ftco-navbar">
+	    <div class="container">
+	      <a class="navbar-brand" href="index.html">Deepanshu Dagdi</a>
+	      <button class="navbar-toggler js-fh5co-nav-toggle fh5co-nav-toggle" type="button" data-toggle="collapse" data-target="#ftco-nav" aria-controls="ftco-nav" aria-expanded="false" aria-label="Toggle navigation">
+	        <span class="oi oi-menu"></span> Menu
+	      </button>
+
+	      <div class="collapse navbar-collapse" id="ftco-nav">
+	        <ul class="navbar-nav nav ml-auto">
+	          <li class="nav-item"><a href="#home-section" class="nav-link"><span>Home</span></a></li>
+	          <li class="nav-item"><a href="#about-section" class="nav-link"><span>About</span></a></li>
+	          <li class="nav-item"><a href="#experience-section" class="nav-link"><span>Experience</span></a></li>
+	          <li class="nav-item"><a href="#education-skills-section" class="nav-link"><span>Education &amp; Skills</span></a></li>
+	          <li class="nav-item"><a href="#project-section" class="nav-link"><span>Projects</span></a></li>
+	          <li class="nav-item"><a href="#contact-section" class="nav-link"><span>Contact</span></a></li>
+	        </ul>
+	      </div>
+	    </div>
+	  </nav>
+
+	  <section id="home-section" class="hero">
+		  <div class="home-slider owl-carousel">
+	       <div class="slider-item">
+	      	<div class="overlay"></div>
+	         <div class="container">
+	          <div class="row d-md-flex no-gutters slider-text align-items-end justify-content-end" data-scrollax-parent="true">
+	          	<div class="one-third js-fullheight order-md-last img" style="background-image:url(images/bg_1.png);">
+	          	 <div class="overlay"></div>
+	          	</div>
+		          <div class="one-forth d-flex align-items-center ftco-animate" data-scrollax=" properties: { translateY: '70%' }">
+		          	<div class="text">
+						<span id="typing-animation"></span>
+
+						<script>
+						const typingAnimationElement = document.getElementById('typing-animation');
+						const typingTexts = [
+							'Business Lead !  ',
+							'Data Analyst !  ',
+							'Operations & Growth !  '
+						];
+
+						function playTypingAnimation(text) {
+							for (let i = 0; i < text.length; i++) {
+								setTimeout(() => {
+									typingAnimationElement.textContent += text[i];
+								}, i * 200);
+							}
+
+							setTimeout(() => {
+								typingAnimationElement.textContent = '';
+								playTypingAnimation(typingTexts[(typingTexts.indexOf(text) + 1) % typingTexts.length]);
+							}, text.length * 200 + 1000);
+						}
+
+						playTypingAnimation(typingTexts[0]);
+						</script>
+						<h1 class="mb-4 mt-3">I'm <span>Deepanshu Dagdi</span></h1>
+			            <h2>Business Lead &amp; Data Analyst</h2>
+			            <p>
+			            	<a href="#experience-section" class="btn btn-primary py-3 px-4">Experience</a> 
+							<a href="https://www.linkedin.com/in/deepanshudagdi/" target="_blank" class="btn btn-primary py-3 px-4">LinkedIn</a>
+							<a href="deepanshudagdi.pdf" download class="btn btn-white btn-outline-white py-3 px-4">Download CV</a>
+			            </p>
+		            </div>
+		          </div>
+	        	</div>
+	        </div>
+	      </div>
+		</div>
+    </section>
+
+    <!-- ABOUT SECTION -->
+    <section class="ftco-about img ftco-section ftco-no-pb" id="about-section">
+    	<div class="container">
+			<div class="row">
+				<div class="row d-flex align-items-stretch">
+					<div class="col-md-6 col-lg-5 d-flex">
+						<div class="img-about img d-flex align-items-stretch">
+							<div class="overlay">
+								<div class="row">
+									<div class="col-sm-6 col-md-5">
+									  <div class="about-img">
+										<img src="images/about-me.png" class="img-fluid rounded b-shadow-a" alt="Deepanshu Dagdi">
+									  </div>
+									</div>
+									<div class="col-sm-6 col-md-7">
+									  <div class="about-info">
+										<br>
+										<p><span class="title-s">Name: </span> <span>Deepanshu Dagdi</span></p>
+										<p><span class="title-s">Role: </span> <span>Business Lead &amp; Analyst</span></p>
+										<p><span class="title-s">Location: </span> <span>Bangalore, Karnataka</span></p>
+										<p><span class="title-s">Phone: </span> <span><a href="tel:+917014401477" style="color: #ccc;">+91 7014401477</a></span></p>
+										<p><span class="title-s">Email: </span> <span><a href="mailto:deepanshudagdi@gmail.com" style="color: #ccc;">deepanshudagdi@gmail.com</a></span></p>
+									  </div>
+									</div>
+								  </div>
+
+								<div class="skill-mf">
+									<p class="title-s">Skills Overview</p>
+
+									<span>Data Analysis (SQL &amp; Spreadsheets)</span> <span class="pull-right">95%</span>
+									<div class="progress">
+										<div class="progress-bar" role="progressbar" style="width: 95%;" aria-valuenow="95" aria-valuemin="0" aria-valuemax="100"></div>
+									</div>
+									
+									<span>Data Visualization (Sheets Dashboards, Power BI)</span> <span class="pull-right">90%</span>
+									<div class="progress">
+										<div class="progress-bar" role="progressbar" style="width: 90%" aria-valuenow="90" aria-valuemin="0" aria-valuemax="100"></div>
+									</div>
+									
+									<span>AI Workflow Design (Multi-step Automations)</span> <span class="pull-right">90%</span>
+									<div class="progress">
+										<div class="progress-bar" role="progressbar" style="width: 90%" aria-valuenow="90" aria-valuemin="0" aria-valuemax="100"></div>
+									</div>
+									
+									<span>Business Ownership &amp; P&amp;L Management</span> <span class="pull-right">95%</span>
+									<div class="progress">
+										<div class="progress-bar" role="progressbar" style="width: 95%" aria-valuenow="95" aria-valuemin="0" aria-valuemax="100"></div>
+									</div>
+
+									<span>Cross-Functional Team Coordination &amp; Scaling</span> <span class="pull-right">90%</span>
+									<div class="progress">
+										<div class="progress-bar" role="progressbar" style="width: 90%" aria-valuenow="90" aria-valuemin="0" aria-valuemax="100"></div>
+									</div>
+								</div>
+							</div>
+						</div>
+					</div>
+					
+					<div class="col-md-6 col-lg-7 pl-lg-5 pb-5">
+						<div class="row justify-content-start pb-3">
+							<div class="col-md-12 heading-section ftco-animate">
+								<h1 class="big">About</h1>
+								<h2 class="mb-4">About Me</h2>
+								
+								<p>Experienced in building ventures from the ground up, managing ₹4.26 Cr+ in transaction volume, leading 20-member cross-functional sales teams across 4 cities, optimizing conversion rates from 30% to 60%, and designing multi-step AI-powered workflows.</p>
+								
+								<ul class="about-info mt-4 px-md-0 px-2">
+									<li class="d-flex"><span>Profile:</span> <span>Business Operations, Growth &amp; Analytics</span></li>
+									<li class="d-flex"><span>Experience:</span> <span>Dagdi Investments, Urban Company</span></li>
+									<li class="d-flex"><span>Education:</span> <span>BCA (Specialization in AI &amp; IoT) &mdash; ICFAI University</span></li>
+									<li class="d-flex"><span>Technical Skills:</span> <span>SQL, Spreadsheets, Power BI, AI Workflow Design, Python</span></li>
+									<li class="d-flex"><span>Soft Skills:</span> <span>Business Ownership, Team Leadership, Report Generation, Delegation</span></li>
+									<li class="d-flex"><span>Certifications:</span> <span>Microsoft Azure AI Fundamentals, IBM Data Analysis Using Python</span></li>
+									<li class="d-flex"><span>Languages:</span> <span>English, Hindi</span></li>
+								</ul>
+							</div>
+						</div>
+
+						<div class="counter-wrap ftco-animate d-flex mt-md-3">
+							<div class="text">
+								<p class="mb-4">
+									<span class="number" data-number="21">0</span> <span>+</span>
+									<span>&nbsp; Deals Closed &bull; ₹4.26 Cr+ Portfolio Volume</span>
+								</p>
+								<p>
+									<a href="https://www.linkedin.com/in/deepanshudagdi/" target="_blank" class="btn btn-primary py-3 px-3">LinkedIn</a>
+									<a href="https://github.com/deepanshudagdi" target="_blank" class="btn btn-white btn-outline-white py-3 px-3">GitHub</a>
+									<a href="deepanshudagdi.pdf" download class="btn btn-primary py-3 px-3">Download CV</a>
+								</p>
+							</div>
+						</div>
+					</div>
+				</div>
+			</div>
+		</div>
+    </section>
+
+    <!-- WORK EXPERIENCE SECTION -->
+    <section class="ftco-section ftco-no-pb" id="experience-section">
+    	<div class="container">
+    		<div class="row justify-content-center pb-5">
+				<div class="col-md-10 heading-section text-center ftco-animate">
+					<h1 class="big big-2">Experience</h1>
+					<h2 class="mb-4">Work Experience</h2>
+					<p>Key roles in business leadership, revenue ownership, operational excellence, and sales team management</p>
+				</div>
+        	</div>
+
+			<div class="row">
+				<h1 class="big-4">Experience</h1>
+				<div class="underline"></div>
+			</div>
+			<br>
+		
+			<div class="row">
+				<!-- Dagdi Investments -->
+				<div class="col-md-12">
+					<div class="resume-wrap ftco-animate">
+						<span class="date">Nov 2025 - Nov 2026</span>
+						<h2>Business Lead</h2>
+						<span class="position">Dagdi Investments &nbsp;|&nbsp; <a href="https://www.dagdiinvestments.com/" target="_blank" style="color: #ffbd39; text-decoration: underline;">Link</a></span>
+						<p class="mt-3">Built a real estate brokerage and property investment venture, managing end-to-end marketplace operations, supply-side partnerships, and revenue execution across tier-3 markets.</p>
+						<ul>
+							<li><strong>P&amp;L &amp; Revenue Ownership:</strong> Built the business from the ground up, generating <strong>₹5.21 lakh</strong> in commission profit by successfully closing <strong>21 property transactions</strong> across a <strong>₹4.26 crore</strong> transaction portfolio.</li>
+							<li><strong>Supply-Side Network Development:</strong> Built and actively managed a supply-side network of <strong>50+ local real estate agents</strong> and property owners, collaborating closely to source consistent property inventory and unlock high-margin deal flow.</li>
+							<li><strong>Demand-Side &amp; WhatsApp Marketing:</strong> Drove buyer acquisition and lead nurturing through targeted WhatsApp marketing campaigns&mdash;leveraging segmented broadcast lists, curated property catalogs, and direct follow-up workflows to convert high-intent buyers and investors.</li>
+						</ul>
+					</div>
+				</div>
+
+				<!-- Urban Company -->
+				<div class="col-md-12">
+					<div class="resume-wrap ftco-animate">
+						<span class="date">January 2025 - Sept 2025</span>
+						<h2>Business Development Associate</h2>
+						<span class="position">Urban Company &mdash; Native Smart Locks Category</span>
+						
+						<p class="subheading-skill mt-3">Business Operations &amp; Performance Management</p>
+						<ul>
+							<li>Owned Home Demo workstream performance, identifying conversion bottlenecks through lead-level analysis and customer interaction audits, improving conversion rates from <strong>30% to 60%</strong>.</li>
+							<li>Led a <strong>20-member sales team</strong> across 4 cities, driving operational execution and consistently maintaining an <strong>85% Home Demo fulfillment rate</strong>.</li>
+							<li>Expanded operational capacity by hiring sales executives and conducting structured sales training across multiple cities.</li>
+						</ul>
+
+						<p class="subheading-skill mt-3">Growth &amp; Customer Acquisition</p>
+						<ul>
+							<li>Executed targeted digital marketing campaigns through WhatsApp and push notifications, generating <strong>60+ qualified leads</strong> from 500+ targeted audience members.</li>
+							<li>Led on-ground residential society activations, generating <strong>50+ additional qualified leads</strong> through offline customer acquisition initiatives.</li>
+						</ul>
+					</div>
+				</div>
+			</div>
+    	</div>
+    </section>
+
+    <!-- EDUCATION, CERTIFICATIONS & SKILLS SECTION -->
+    <section class="ftco-section ftco-no-pb" id="education-skills-section">
+    	<div class="container">
+    		<div class="row justify-content-center pb-5">
+				<div class="col-md-10 heading-section text-center ftco-animate">
+					<h1 class="big big-2">Credentials</h1>
+					<h2 class="mb-4">Education, Skills &amp; Certifications</h2>
+					<p>Academic foundation, industry certifications, and domain competencies</p>
+				</div>
+        	</div>
+
+			<!-- Education Subsection -->
+			<div class="row">
+				<h1 class="big-4">Education</h1>
+				<div class="underline"></div>
+			</div>
+			<br>
+			<div class="row">
+				<div class="col-md-12">
+					<div class="resume-wrap ftco-animate">
+						<span class="date">2020 - 2023</span>
+						<h2>Bachelor of Computer Applications (BCA)</h2>
+						<span class="position">ICFAI University, Jaipur &mdash; Specialization in AI &amp; IoT</span>
+						<p class="mt-3"><strong>Related Coursework:</strong> SQL, Cloud Computing, Machine Learning (ML), Natural Language Processing (NLP)</p>
+					</div>
+				</div>
+			</div>
+
+			<br>
+			<br>
+
+			<!-- Certifications Subsection -->
+			<div class="row">
+				<h1 class="big-4">Certifications</h1>
+				<div class="underline"></div>
+			</div>
+			<br>
+			<div class="row">
+				<div class="col-md-6">
+					<div class="resume-wrap ftco-animate">
+						<span class="date">Microsoft Certified</span>
+						<h2>Azure AI Fundamentals</h2>
+						<span class="position">Microsoft</span>
+						<p class="mt-3">Demonstrated foundational knowledge of machine learning (ML) and artificial intelligence (AI) concepts and related Microsoft Azure services.</p>
+						<p><a href="https://www.credly.com/badges/400d2e7c-944c-4f68-9f71-90c8728cf1eb/public_url" target="_blank" class="btn btn-primary py-2 px-3">View Credly Badge</a></p>
+					</div>
+				</div>
+				<div class="col-md-6">
+					<div class="resume-wrap ftco-animate">
+						<span class="date">IBM Professional Certificate</span>
+						<h2>Data Analysis Using Python</h2>
+						<span class="position">IBM</span>
+						<p class="mt-3">Hands-on expertise in analyzing data using Python libraries, data wrangling, exploratory data analysis, and predictive model development.</p>
+						<p><a href="https://www.credly.com/badges/dc2b8d39-2123-4856-b47d-672b941bc917/public_url" target="_blank" class="btn btn-primary py-2 px-3">View Credly Badge</a></p>
+					</div>
+				</div>
+			</div>
+
+			<br>
+			<br>
+
+			<!-- Detailed Skills Subsection -->
+			<div class="row">
+				<h1 class="big-4">Skills &amp; Competencies</h1>
+				<div class="underline"></div>
+			</div>
+			<br>
+			<div class="row">
+				<div class="col-md-6">
+					<div class="resume-wrap ftco-animate">
+						<span class="date">Technical Skills</span>
+						<h2>Data &amp; AI Systems</h2>
+						<ul class="mt-3">
+							<li><strong>Data Analysis:</strong> SQL, Spreadsheets (Google Sheets, Microsoft Excel)</li>
+							<li><strong>Data Visualization:</strong> Google Sheets Dashboards, Microsoft Power BI</li>
+							<li><strong>AI Workflow Design:</strong> Designing multi-step AI-powered workflows &amp; automations</li>
+							<li><strong>Core Foundations:</strong> Python, Cloud Computing, ML, NLP</li>
+						</ul>
+						<div class="mt-3">
+							<span class="badge-tag">SQL</span>
+							<span class="badge-tag">Spreadsheets</span>
+							<span class="badge-tag">Power BI</span>
+							<span class="badge-tag">AI Workflows</span>
+							<span class="badge-tag">Python</span>
+							<span class="badge-tag">Dashboards</span>
+						</div>
+					</div>
+				</div>
+				<div class="col-md-6">
+					<div class="resume-wrap ftco-animate">
+						<span class="date">Soft Skills</span>
+						<h2>Business &amp; Leadership</h2>
+						<ul class="mt-3">
+							<li><strong>Business Ownership:</strong> End-to-end P&amp;L ownership, market development &amp; brokerage operations</li>
+							<li><strong>Cross-Functional Team Coordination:</strong> Led 20-member sales team across 4 cities</li>
+							<li><strong>Report Generation:</strong> Lead-level analysis, conversion audits, and data-backed business reporting</li>
+							<li><strong>Delegation &amp; Managing:</strong> Operational capacity expansion, structured sales training</li>
+						</ul>
+						<div class="mt-3">
+							<span class="badge-tag">Business Ownership</span>
+							<span class="badge-tag">Cross-Functional Leadership</span>
+							<span class="badge-tag">Report Generation</span>
+							<span class="badge-tag">Team Delegation</span>
+							<span class="badge-tag">P&amp;L Management</span>
+						</div>
+					</div>
+				</div>
+			</div>
+    	</div>
+    </section>
+
+    <!-- PROJECTS SECTION -->
+    <section class="ftco-section" id="project-section">
+      <div class="container">
+        <div class="row justify-content-center mb-5 pb-5">
+          <div class="col-md-7 heading-section text-center ftco-animate">
+            <h1 class="big big-2">Projects</h1>
+            <h2 class="mb-4">Data Analytics Projects</h2>
+            <p>Exploratory data analysis, business intelligence, and insights projects</p>
+          </div>
+        </div>
+
+        <div class="row">
+			<div class="col-md-6">
+				<div class="resume-wrap ftco-animate">
+					<span class="date">EDA Hotel Booking</span>
+					<p class="mt-4">Analysis of hotel booking dataset to derive actionable insights and optimize revenue and operational decisions for hospitality businesses.</p>
+					<ul>
+						<li>Booking Behavior &amp; Cancellation Rates</li>
+						<li>Room Types &amp; Length of Stay</li>
+						<li>Geographic Insights &amp; Seasonal Booking Patterns</li>
+						<li>Guest Types, Loyalty &amp; Revenue Analysis</li>
+					</ul>
+					<p><a href="https://github.com/deepanshudagdi/EDA-Hotel-Bookings" target="_blank" class="btn btn-primary py-2 px-3">View Project GitHub</a></p>
+				</div>
+			</div>
+
+			<div class="col-md-6">
+				<div class="resume-wrap ftco-animate">
+					<span class="date">Unemployment in India</span>
+					<p class="mt-4">In-depth exploratory analysis of unemployment trends and economic impacts across Indian states and regions.</p>
+					<ul>
+						<li>Estimated Employed &amp; Unemployment Rates</li>
+						<li>State-wise and Region-wise Trend Analysis</li>
+						<li>Data distributions analyzed via Box Plots &amp; Scatter Plots</li>
+						<li>Multi-dimensional breakdown using Sunburst Charts</li>
+					</ul>
+					<p><a href="https://github.com/deepanshudagdi/Unemployment-in-India" target="_blank" class="btn btn-primary py-2 px-3">View Project GitHub</a></p>
+				</div>
+			</div>
+		</div>
+
+		<div class="row mt-4">
+			<div class="col-md-6">
+				<div class="resume-wrap ftco-animate">
+					<span class="date">Ted Talks Data Analysis</span>
+					<p class="mt-4">End-to-end data cleansing and exploratory data analysis of TED Talks using data visualization to find engagement drivers.</p>
+					<ul>
+						<li>Identified most popular TED talks &amp; speakers</li>
+						<li>Evaluated correlations between views, engagement, and likes</li>
+						<li>Frequency analysis of recurring influential authors</li>
+					</ul>
+					<p><a href="https://github.com/deepanshudagdi/Ted-Talk-Data-Analysis" target="_blank" class="btn btn-primary py-2 px-3">View Project GitHub</a></p>
+				</div>
+			</div>
+
+			<div class="col-md-6">
+				<div class="resume-wrap ftco-animate">
+					<span class="date">EDA Shark Tank India</span>
+					<p class="mt-4">Exploratory data analysis on 'Shark Tank India' episodes to uncover pitch patterns, valuation trends, and investment behaviors.</p>
+					<ul>
+						<li>Total episodes, pitchers, and deal completion rates</li>
+						<li>Pitchers' asking valuations (High vs Low)</li>
+						<li>Shark attendance frequency and individual investment distributions</li>
+						<li>Analysis of multi-shark syndicate investments</li>
+					</ul>
+					<p><a href="https://github.com/deepanshudagdi/EDA-Shark-Tank-India" target="_blank" class="btn btn-primary py-2 px-3">View Project GitHub</a></p>
+				</div>
+			</div>
+		</div>
+
+		<div class="row justify-content-center mt-5">
+			<div class="col-md-6 text-center ftco-animate">
+				<p><a href="https://github.com/deepanshudagdi" target="_blank" class="btn btn-primary py-3 px-5">See More Projects on GitHub</a></p>
+			</div>
+		</div>
+      </div>
+    </section>
+
+    <!-- CONTACT SECTION -->
+    <section class="ftco-section contact-section ftco-no-pb" id="contact-section">
+      <div class="container">
+      	<div class="row justify-content-center mb-5 pb-3">
+          <div class="col-md-7 heading-section text-center ftco-animate">
+            <h1 class="big big-2">Contact</h1>
+            <h2 class="mb-4">Contact Me</h2>
+            <p>Feel free to reach out for business opportunities, collaborations, or inquiries!</p>
+          </div>
+        </div>
+
+        <div class="row d-flex contact-info mb-5">
+          <div class="col-md-6 col-lg-3 d-flex ftco-animate">
+          	<div class="align-self-stretch box p-3 text-center">
+          		<div class="icon d-flex align-items-center justify-content-center">
+          			<span class="icon-map-signs"></span>
+          		</div>
+          		<h3 class="mb-4">Location</h3>
+	            <p>Bangalore, Karnataka, India</p>
+	          </div>
+          </div>
+          <div class="col-md-6 col-lg-3 d-flex ftco-animate">
+          	<div class="align-self-stretch box p-3 text-center">
+          		<div class="icon d-flex align-items-center justify-content-center">
+          			<span class="icon-phone2"></span>
+          		</div>
+          		<h3 class="mb-4">Phone Number</h3>
+	            <p><a href="tel:+917014401477">+91 7014401477</a></p>
+	          </div>
+          </div>
+          <div class="col-md-6 col-lg-3 d-flex ftco-animate">
+          	<div class="align-self-stretch box p-3 text-center">
+          		<div class="icon d-flex align-items-center justify-content-center">
+          			<span class="icon-paper-plane"></span>
+          		</div>
+          		<h3 class="mb-4">Email</h3>
+	            <p><a href="mailto:deepanshudagdi@gmail.com">deepanshudagdi@gmail.com</a></p>
+	          </div>
+          </div>
+          <div class="col-md-6 col-lg-3 d-flex ftco-animate">
+          	<div class="align-self-stretch box p-4 text-center">
+          		<div class="icon d-flex align-items-center justify-content-center">
+          			<span class="icon-globe"></span>
+          		</div>
+          		<h3 class="mb-4">Download CV</h3>
+	            <p><a href="deepanshudagdi.pdf" download>Get CV (PDF)</a></p>
+	          </div>
+          </div>
+        </div>
+
+		<div class="row justify-content-center">
+			<div class="col-md-7 ftco-animate text-center">
+				<h2>Ready to collaborate? <a href="mailto:deepanshudagdi@gmail.com" class="btn btn-primary py-3 px-5">Get in Touch</a></h2>
+			</div>
+		</div>
+		<br>
+		<ul class="ftco-footer-social list-unstyled d-flex justify-content-center align-items-center mb-0">
+			<li class="ftco-animate normal-txt">Connect with me on &nbsp;</li>
+			<li class="ftco-animate"><a href="https://www.linkedin.com/in/deepanshudagdi/" target="_blank"><span class="icon-linkedin"></span></a></li>  
+			<li class="ftco-animate"><a href="https://github.com/deepanshudagdi" target="_blank"><span class="icon-github"></span></a></li>
+			<li class="ftco-animate"><a href="https://twitter.com/ohdeepanshu" target="_blank"><span class="icon-twitter"></span></a></li>
+		</ul>
+		<br>
+      </div>
+ 	</section>
+
+    <footer class="ftco-footer ftco-section">
+		<div class="container">
+		  <div class="row">
+			<div class="col-md-12 text-center">
+			  <p>Copyright &copy;<script>document.write(new Date().getFullYear());</script> Deepanshu Dagdi. All rights reserved.</p>
+			</div>
+		  </div>
+		</div>
+	</footer>
+
+  <!-- loader -->
+  <div id="ftco-loader" class="show fullscreen"><svg class="circular" width="48px" height="48px"><circle class="path-bg" cx="24" cy="24" r="22" fill="none" stroke-width="4" stroke="#eeeeee"/><circle class="path" cx="24" cy="24" r="22" fill="none" stroke-width="4" stroke-miterlimit="10" stroke="#F96D00"/></svg></div>
+
+  <script src="js/jquery.min.js"></script>
+  <script src="js/jquery-migrate-3.0.1.min.js"></script>
+  <script src="js/popper.min.js"></script>
+  <script src="js/bootstrap.min.js"></script>
+  <script src="js/jquery.easing.1.3.js"></script>
+  <script src="js/jquery.waypoints.min.js"></script>
+  <script src="js/jquery.stellar.min.js"></script>
+  <script src="js/owl.carousel.min.js"></script>
+  <script src="js/jquery.magnific-popup.min.js"></script>
+  <script src="js/aos.js"></script>
+  <script src="js/jquery.animateNumber.min.js"></script>
+  <script src="js/scrollax.min.js"></script>
+  
+  <script src="js/main.js"></script>
+    
+  </body>
+</html>
